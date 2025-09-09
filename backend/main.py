@@ -5,8 +5,6 @@ from fastapi.staticfiles import StaticFiles
 from database import Base, engine
 from routers import persons, marriages, tree
 
-Base.metadata.create_all(bind=engine)
-
 app = FastAPI(title="Family Tree API")
 
 # CORS for dev

@@ -55,7 +55,7 @@ export default function PersonDetail({ API, node, people, onUpdated, onDeleted }
       <h3>Details</h3>
 
       {/* Photo */}
-      {node.photo_url && <img src={`http://localhost:8000${node.photo_url}`} alt="" width={120} className="mb-3 rounded-circle" />}
+      {node.photo_url && <img src={`https://family-tree-1372.onrender.com${node.photo_url}`} alt="" width={120} className="mb-3 rounded-circle" />}
 
       <div className="mb-2">
         <label className="form-label">First Name</label>
